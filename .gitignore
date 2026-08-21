@@ -1,0 +1,43 @@
+# Large build artifacts
+*.iso
+*.img
+*.squashfs
+*.sha256
+
+# Virtual machine disks
+*.vmdk
+*.vdi
+*.qcow2
+*.ova
+
+# Cubic/build output
+build/
+work/
+out/
+cubic/
+
+# Downloaded archives and packages
+*.tar
+*.tar.*
+*.zip
+*.7z
+*.deb
+*.rpm
+*.snap
+
+# Secrets
+*.key
+*.pem
+*.gpg
+*.asc
+secrets/
+.env
+
+# Editor and OS files
+*~
+*.swp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
